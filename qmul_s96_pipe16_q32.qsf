@@ -1,0 +1,14 @@
+set_global_assignment -name TOP_LEVEL_ENTITY qmul_s96_pipe16_q32
+
+set_global_assignment -name SYSTEMVERILOG_FILE qmul_s96_pipe16_q32.sv
+set_global_assignment -name SYSTEMVERILOG_FILE mul_s96_pipe16_csa.sv
+
+set_global_assignment -name SDC_FILE qmul_s96_pipe16_q32.sdc
+
+set_global_assignment -name DEVICE AGFB027R24C2E2VR2
+set_global_assignment -name FAMILY Agilex
+set_global_assignment -name OPTIMIZATION_MODE "SUPERIOR PERFORMANCE WITH MAXIMUM PLACEMENT EFFORT"
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 1
+set_global_assignment -name PWRMGT_VOLTAGE_OUTPUT_FORMAT "LINEAR FORMAT"
+set_global_assignment -name PWRMGT_LINEAR_FORMAT_N "-12"
+set_global_assignment -name LAST_QUARTUS_VERSION "22.4.0 Pro Edition"

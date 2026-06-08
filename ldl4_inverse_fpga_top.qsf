@@ -1,0 +1,21 @@
+set_global_assignment -name TOP_LEVEL_ENTITY ldl4_inverse_fpga_top
+
+set_global_assignment -name SYSTEMVERILOG_FILE delay_line.sv
+set_global_assignment -name SYSTEMVERILOG_FILE mul_s96_pipe16_csa.sv
+set_global_assignment -name SYSTEMVERILOG_FILE qmul_s96_pipe16_q32.sv
+set_global_assignment -name SYSTEMVERILOG_FILE qwide_div_radix4_srt_csa_2cycle_pipe_W96_ready.sv
+set_global_assignment -name SYSTEMVERILOG_FILE matrix_ram_1024.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ldl4_ldl_closedform_core_wide_q3232_WIDE96_SRTDIV.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ldl4_inverse_engine_realtime_ram_q3232.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ldl4_inverse_fpga_top.sv
+
+set_global_assignment -name MIF_FILE A_full_matrix_1024.mem
+set_global_assignment -name SDC_FILE ldl4_inverse_fpga_top.sdc
+
+set_global_assignment -name DEVICE AGFB027R24C2E2VR2
+set_global_assignment -name FAMILY Agilex
+set_global_assignment -name OPTIMIZATION_MODE "SUPERIOR PERFORMANCE WITH MAXIMUM PLACEMENT EFFORT"
+set_global_assignment -name PWRMGT_VOLTAGE_OUTPUT_FORMAT "LINEAR FORMAT"
+set_global_assignment -name PWRMGT_LINEAR_FORMAT_N "-12"
+set_global_assignment -name LAST_QUARTUS_VERSION "22.4.0 Pro Edition"
+set_global_assignment -name POWER_APPLY_THERMAL_MARGIN ADDITIONAL
