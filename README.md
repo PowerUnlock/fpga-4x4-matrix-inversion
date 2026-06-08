@@ -13,7 +13,7 @@ The design targets Intel Agilex FPGA devices and uses fixed-point arithmetic, de
 - Fully pipelined streaming design
 - One inverse matrix output per clock cycle after pipeline fill
 - Custom DSP-free fixed-point multiplier
-- Custom radix-4 SRT/CSA fixed-point divider
+- Custom radix-2 fixed-point divider
 - Verified using Questa simulation
 - Synthesized and fitted using Intel Quartus Prime Pro
 - Achieved 408 MHz Fmax on Intel Agilex with 0 DSP blocks
